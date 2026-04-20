@@ -1,0 +1,9 @@
+3d_head_stylization_ckpts
+__pycache__
+checkpoints/
+dnnlib/__pycache__
+torch_utils/__pycache__
+torch_utils/ops/__pycache__
+training/__pycache__
+training/volumetric_rendering/__pycache__
+work_dirs/
