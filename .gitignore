@@ -7,3 +7,4 @@ torch_utils/ops/__pycache__
 training/__pycache__
 training/volumetric_rendering/__pycache__
 work_dirs/
+/models
