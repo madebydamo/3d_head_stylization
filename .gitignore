@@ -8,3 +8,4 @@ training/__pycache__
 training/volumetric_rendering/__pycache__
 work_dirs/
 /models
+/depth_anything_v2
